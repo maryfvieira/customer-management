@@ -1,0 +1,244 @@
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f6f9;
+    color: #343a40;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.app-header {
+    height: 65px;
+    background: #202b3c;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.12);
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+    background: #2563eb;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.user-avatar {
+    width: 34px;
+    height: 34px;
+    background: #405673;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.sidebar {
+    background: #263449;
+    min-height: calc(100vh - 105px);
+    padding: 20px 12px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-section-title {
+    color: #8999ad;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 18px 12px 8px;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 12px;
+    margin-bottom: 4px;
+    color: #cbd5e1 !important;
+    text-decoration: none !important;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: background .2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: #405673;
+    color: #ffffff !important;
+}
+
+.menu-icon {
+    width: 20px;
+    text-align: center;
+    font-size: 17px;
+}
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.main-content {
+    padding: 25px;
+    flex: 1;
+    min-width: 0;
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.app-footer {
+    min-height: 40px;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    color: #64748b;
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 11px;
+}
+
+.app-footer span {
+    margin-left: 8px;
+}
+
+/* ========================================
+   PRIMEFACES - AJUSTES VISUAIS
+======================================== */
+
+.ui-panel {
+    border-radius: 7px !important;
+    overflow: hidden;
+}
+
+.ui-panel .ui-panel-titlebar {
+    padding: 12px 15px !important;
+}
+
+.ui-datatable table {
+    font-size: 13px;
+}
+
+.ui-datatable thead th {
+    background: #f1f5f9 !important;
+    color: #334155 !important;
+    padding: 12px !important;
+}
+
+.ui-datatable tbody td {
+    padding: 10px !important;
+}
+
+.ui-button {
+    border-radius: 5px !important;
+}
+
+.ui-inputfield {
+    border-radius: 5px !important;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 767px) {
+
+    .app-header {
+        padding: 0 12px;
+    }
+
+    .brand-name {
+        font-size: 14px;
+    }
+
+    .header-user .user-name {
+        display: none;
+    }
+
+    .sidebar {
+        min-height: auto;
+        padding: 10px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .menu-section-title {
+        display: none;
+    }
+
+    .menu-link {
+        margin: 0;
+        padding: 9px;
+    }
+
+    .main-content {
+        padding: 15px 10px;
+    }
+
+    .app-footer span {
+        display: block;
+        margin: 5px 0 0;
+    }
+}

@@ -1,0 +1,55 @@
+
+<ui:composition
+        xmlns="http://www.w3.org/1999/xhtml"
+        xmlns:h="http://xmlns.jcp.org/jsf/html"
+        xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+
+    <nav class="sidebar-nav">
+
+        <div class="menu-section-title">
+            PRINCIPAL
+        </div>
+
+        <h:link outcome="/pages/index"
+                styleClass="menu-link">
+
+            <span class="menu-icon">⌂</span>
+            <span>Dashboard</span>
+
+        </h:link>
+
+        <div class="menu-section-title">
+            CADASTROS
+        </div>
+
+        <h:link outcome="/pages/clientes/clientes"
+                styleClass="menu-link">
+
+            <span class="menu-icon">♙</span>
+            <span>Clientes</span>
+
+        </h:link>
+
+        <h:link outcome="/pages/usuarios/usuarios"
+                styleClass="menu-link">
+
+            <span class="menu-icon">♧</span>
+            <span>Usuários</span>
+
+        </h:link>
+
+        <div class="menu-section-title">
+            OUTROS
+        </div>
+
+        <h:link outcome="/pages/relatorios"
+                styleClass="menu-link">
+
+            <span class="menu-icon">▤</span>
+            <span>Relatórios</span>
+
+        </h:link>
+
+    </nav>
+
+</ui:composition>
